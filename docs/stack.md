@@ -9,7 +9,7 @@
 - **Login:** _z. B. Supabase Auth oder keins_
 - **Tests:** _z. B. Vitest + Playwright_
 - **Paketmanager:** _z. B. npm_
-- **Hosting:** _z. B. Hostinger VPS_
+- **Hosting:** _z. B. eigener VPS_
 - **Stack-Packs:** _Factory-Hinweise für diesen Stack, z. B. `nextjs`, `supabase` (siehe Factory-Repo `workflows/starter-kit/stacks/`)_
 
 ## Konventionen
